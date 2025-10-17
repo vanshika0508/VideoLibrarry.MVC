@@ -1,0 +1,35 @@
+
+@model VideoLibrary.MVC.Models.VideoRequest
+<div class="text-center">
+<form asp-action="RequestForm" method="post">
+<table class="table table-bordered">
+<tr>
+<th><label asp-for="VideoName">Video name</label></th>
+<td>
+<select asp-for="VideoName" class="form-select" required>
+            <option value="" disabled selected>-- Select a video --</option>
+            <option value="Harry Potter">Harry Potter</option>
+            <option value="Mickey Mouse">Mickey Mouse</option>
+            <option value="Snowwhite">Snowwhite</option>
+        </select>
+</td>
+</tr>
+<tr>
+<th><label asp-for="Name">Your Name</label></th>
+<th><input asp-for= "Name"></th>
+</tr>
+<tr>
+<th><label asp-for="DurationDays">Duration</label></th>
+<th><input asp-for="DurationDays" /></th>
+</tr>
+<tr>
+<th><button type="submit" class="btn btn-primary btn-lg">Submit Request</button></th>
+
+<th><a href="@Url.Action("Index", "Home")" class="btn btn-secondary btn-lg ms-2">Cancel</a></th>
+                    
+</tr>
+
+
+</form>
+</table>
+</div>
